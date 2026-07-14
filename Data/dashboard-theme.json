@@ -1,0 +1,23 @@
+{
+  "name": "DarkAnalytics",
+  "dataColors": ["#4C8DFF","#22C7B5","#F5A623","#9B7CF0","#F2617A","#3ECF8E"],
+  "background": "#121B2E",
+  "foreground": "#EAF0FA",
+  "tableAccent": "#4C8DFF",
+  "good": "#3ECF8E",
+  "bad": "#F2617A",
+  "neutral": "#F5A623",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI Semibold", "color": "#EAF0FA" },
+    "title": { "fontFace": "Segoe UI Semibold", "color": "#EAF0FA" },
+    "label": { "fontFace": "Segoe UI", "color": "#8CA0C2" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#121B2E" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#22304A" } }, "radius": 14 }]
+      }
+    }
+  }
+}

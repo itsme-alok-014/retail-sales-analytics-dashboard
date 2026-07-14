@@ -1,0 +1,20 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Power BI temporary files
+*.tmp
+*.bak
+*.lck
+
+# Office temporary files
+~$*
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
